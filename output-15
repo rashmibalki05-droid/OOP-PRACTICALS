@@ -1,2 +1,32 @@
-Hello
-Welcome to C++
+1. Create file
+2. Update (append) file
+3. Read file
+Enter your choice: 1
+Enter text: Quarterly Report
+Text saved successfully.
+
+Enter your choice: 1
+Enter text: Again
+Error: document already exists. Use Update instead.
+
+Enter your choice: 2
+Enter text: Revenue: 10L
+Text saved successfully.
+
+Enter your choice: 3
+Quarterly Report
+Revenue: 10L
+
+Enter your choice: 4
+Invalid choice.
+
+Enter your choice: 2
+Enter text: Hello
+Error: document not found. Create it first.
+
+Enter your choice: 3
+Could not open the file.
+
+Enter your choice: 1
+Enter text: Again
+Text saved successfully.
